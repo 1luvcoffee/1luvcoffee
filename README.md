@@ -10,3 +10,7 @@
 <br>
 
 <i>“Wish my head was as quiet as you are.”</i>
+
+<br>
+
+<img src="(https://imgur.com/a/f9LoAhD)" width="400"/>
