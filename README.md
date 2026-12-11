@@ -18,3 +18,7 @@
 <br>
 
 <img width="400" alt="image0 (2)" src="https://github.com/user-attachments/assets/3de18dd7-e49f-4745-a934-7c617db152b9" />
+
+<br>
+
+<i>───────────────</i>
