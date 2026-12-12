@@ -23,3 +23,13 @@
 <br>
 
 <i>───────────────</i>
+
+<br>
+
+<p align="center">
+  <a href="https://1luvcoffee.atabook.org">新book</a>
+  &nbsp;&nbsp; 𓈒 &nbsp;&nbsp;
+  <a href="https://pronouns.cc/@1luvcoffee">ᴘʀɴs</a>
+  &nbsp;&nbsp; 𓈒 &nbsp;&nbsp;
+  <a href="https://decomytree.net/t/tbvzvjxq">ᴛʀᴇᴇ</a>
+</p>
